@@ -1,0 +1,6 @@
+{
+  "name": "Bingsu & Brew",
+  "description": "A cozy Seoul-style cafe simulation game where you craft dalgona lattes, iced matcha, strawberry milk, and Korean bingsu desserts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
